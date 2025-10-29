@@ -1,0 +1,3 @@
+"Jalankan Perintah"
+
+streamlit run Analisa_Penjualan.py
